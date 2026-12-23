@@ -9,10 +9,26 @@
 <p>
   <a href="https://github.com/Rafix4x"><img src="https://img.shields.io/badge/GitHub-Rafix4x-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <a href="https://github.com/Rafix4x?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Browse-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories" /></a>
-  <img src="https://img.shields.io/badge/Bangladesh-%F0%9F%87%A7%F0%9F%87%A9-00C8FF?style=for-the-badge&labelColor=0D1117" alt="Based in Bangladesh" />
+  <a href="https://rafix4x.cyou"><img src="https://img.shields.io/badge/Portfolio-rafix4x.cyou-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal portfolio" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/stars/Rafix4x/godfather?style=for-the-badge&logo=github&label=STARS&color=7F00FF" alt="Stars on godfather" />
+  <img src="https://img.shields.io/github/last-commit/Rafix4x/Rafix4x?style=for-the-badge&logo=git&color=00C8FF&label=LAST%20UPDATE" alt="Last README update" />
 </p>
 
 </div>
+
+## 📖 Table of Contents
+
+- [👋 About](#-about)
+- [⚙️ What I Build](#️-what-i-build)
+- [🚀 Selected Work](#-selected-work)
+- [🧰 Tech Stack](#-tech-stack)
+- [📡 Now](#-now)
+- [💠 Raficore Principles](#-raficore-principles)
+- [🤝 Work With Me](#-work-with-me)
+- [🔗 Connect](#-connect)
 
 ## 👋 About
 
@@ -24,10 +40,12 @@ I’m **Rafi**, a Bangladesh-based developer focused on backend systems, REST AP
 
 ```js
 const rafi = {
+  role: "Backend developer",
   focus: ["Backend systems", "REST APIs", "Automation"],
-  stack: ["Node.js", "Express", "Python", "JavaScript"],
+  stack: ["Go", "Node.js", "Express", "Python", "JavaScript"],
   learning: ["System design", "Cloud architecture"],
-  contact: "GitHub"
+  openTo: ["Collaboration", "Contract work", "Open-source"],
+  website: "https://rafix4x.cyou"
 };
 ```
 
@@ -40,29 +58,43 @@ const rafi = {
 
 ## 🚀 Selected Work
 
-> Some projects below are private. They are listed for context only; private source code and deployment details are not publicly accessible.
-
-| Project | Focus | Stack | Visibility |
+| Project | Focus | Stack | Status |
 |:--|:--|:--|:--:|
-| **Cyx** | Messenger automation platform | Node.js · MQTT · MongoDB | Private |
-| **cyx-gpt-api** | ChatGPT bridge API | Python · SSE | Private |
-| **Ws-fca** | Facebook chat API library | Node.js · GraphQL | Private |
+| **[godfather](https://github.com/Rafix4x/godfather)** | One-command setup that puts every coding agent you own into operator mode | Python · Shell | ⭐ 11 · Active |
+| **[gemini-api](https://github.com/Rafix4x/gemini-api)** | Gemini Web → OpenAI-compatible API with tool calling, streaming, and vision | Go · Docker | 🟢 Public · [MIT](https://github.com/Rafix4x/gemini-api/blob/main/LICENSE) |
+| **[rafix4x-portfolio](https://github.com/Rafix4x/rafix4x-portfolio)** | 3D portfolio built with Three.js and GSAP, no build step | JavaScript · Three.js | 🟢 Public |
+| **[chatgpt-api](https://github.com/Rafix4x/chatgpt-api)** | Anonymous chatgpt.com as an OpenAI-compatible API | Go | 🟢 Public |
 
-For public code and the latest repository list, visit **[github.com/Rafix4x](https://github.com/Rafix4x?tab=repositories)**.
+Private work (available on request):
+
+| Project | Focus | Stack |
+|:--|:--|:--|
+| **Cyx** | Messenger automation platform | Node.js · MQTT · MongoDB |
+| **cyx-gpt-api** | ChatGPT bridge API | Python · SSE |
+| **Ws-fca** | Facebook chat API library | Node.js · GraphQL |
+
+For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](https://github.com/Rafix4x?tab=repositories)**.
 
 ## 🧰 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,python,html,css,git,github,vercel,railway,linux,vscode,obsidian,cloudflare&theme=dark&perline=7" alt="Node.js, Express, Python, JavaScript, HTML, CSS, Git, GitHub, Vercel, Railway, Linux, VS Code, Obsidian, and Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=go,js,nodejs,express,python,html,css,git,github,vercel,railway,linux,vscode,obsidian,cloudflare,docker&theme=dark&perline=16" alt="Go, Node.js, Express, Python, JavaScript, HTML, CSS, Git, GitHub, Vercel, Railway, Linux, VS Code, Obsidian, Cloudflare, and Docker" />
 </div>
 
 | Area | Technologies |
 |:--|:--|
-| **Backend & APIs** | Node.js, Express, Python, JavaScript |
-| **Web** | HTML, CSS |
-| **Infrastructure** | Linux, Vercel, Railway, Cloudflare |
-| **Workflow** | Git, GitHub, VS Code, Obsidian |
+| **Backend & APIs** | Go, Node.js, Express, Python, JavaScript |
+| **Web** | HTML, CSS, Three.js, GSAP |
+| **Infrastructure** | Linux, Docker, Vercel, Railway, Cloudflare |
+| **Workflow** | Git, GitHub, VS Code, Obsidian, Bash |
 | **Currently learning** | System design and cloud architecture |
+
+## 📡 Now
+
+- 🔧 Building **API services** that stay small and easy to deploy
+- 🧪 Adding tests and CI to my public repositories
+- 📚 Studying **system design** and **cloud architecture**
+- 💬 Open to collaboration and contract work — see [Work With Me](#-work-with-me)
 
 ## 💠 Raficore Principles
 
@@ -75,23 +107,25 @@ For public code and the latest repository list, visit **[github.com/Rafix4x](htt
 3. Ship useful work before polishing the noise.
 4. Learn continuously and improve the system with every iteration.
 
-## 📡 Activity
+## 🤝 Work With Me
 
-I keep my public work and updates on GitHub. Generated activity cards can become stale, so the repository list is the reliable place to see what is currently public.
+- **Open to** — API builds, backend fixes, and automation work
+- **How to reach me** — open an issue or discussion on any public repository
+- **Response time** — usually within a few days
 
-<div align="center">
-  <a href="https://github.com/Rafix4x?tab=overview">View GitHub activity</a>
-  ·
-  <a href="https://github.com/Rafix4x?tab=repositories">Browse repositories</a>
-</div>
+## 🔗 Connect
 
-## 🤝 Connect
+The best way to reach me is on **[GitHub](https://github.com/Rafix4x)** — open an issue or discussion on a relevant public repository, or check my profile for the latest work.
 
-The best way to reach me is **[GitHub](https://github.com/Rafix4x)** — open an issue or discussion on a relevant public repository, or check my profile for the latest work.
-
-<div align="center">
+<p>
   <a href="https://github.com/Rafix4x">
     <img src="https://img.shields.io/badge/Follow_on_GitHub-00F5FF?style=for-the-badge&logo=github&logoColor=0D1117" alt="Follow Rafix4x on GitHub" />
   </a>
+  <a href="https://rafix4x.cyou">
+    <img src="https://img.shields.io/badge/Website-rafix4x.cyou-7F00FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+</p>
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00E5,50:7F00FF,100:00F5FF&height=120&section=footer&animation=twinkling" width="100%" alt="Neon footer" />
 </div>
