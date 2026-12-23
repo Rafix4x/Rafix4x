@@ -135,8 +135,18 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="26" height="26" /> GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rafix4x&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafix4x&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="49%" alt="Top languages" />
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Rafix4x&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+      <img src="https://github-stats-extended.vercel.app/api?username=Rafix4x&show_icons=true&theme=light_github&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" width="49%" alt="GitHub stats" />
+    </picture>
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Rafix4x&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rafix4x&layout=compact&theme=light_github&hide_border=true&langs_count=6" width="49%" alt="Top languages" />
+    </picture>
+  </a>
 </div>
 
 <div align="center">
