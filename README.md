@@ -41,10 +41,6 @@
   <img src="assets/about-god.svg" width="100%" alt="Rafix4x identity illustration" />
 </div>
 
-<div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="rafix4x terminal" />
-</div>
-
 <a href="https://github.com/Sur1ive/contribution-fx">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafix4x/Rafix4x/output/contribution-fx-dark.svg" />
