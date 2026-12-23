@@ -21,7 +21,7 @@
 
 </div>
 
-## 📖 Table of Contents
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Open%20Book.png" alt="Open Book" width="26" height="26" /> Table of Contents
 
 - [👋 About](#-about)
 - [⚙️ What I Build](#️-what-i-build)
@@ -35,7 +35,7 @@
 - [📊 Quick Facts](#-quick-facts)
 - [🔗 Connect](#-connect)
 
-## 👋 About
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="28" height="28" /> About
 
 <div align="center">
   <img src="assets/about-god.svg" width="100%" alt="Rafix4x identity illustration" />
@@ -58,14 +58,14 @@ const rafi = {
 };
 ```
 
-## ⚙️ What I Build
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Gear" width="28" height="28" /> What I Build
 
 - **API services** — focused REST endpoints and integrations
 - **Automation tools** — workflows that remove repetitive work
 - **Backend systems** — event-driven services, bots, and data utilities
 - **Developer tooling** — small, useful utilities that are easy to deploy and maintain
 
-## 🚀 Selected Work
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="28" height="28" /> Selected Work
 
 | Project | Focus | Stack | Status |
 |:--|:--|:--|:--:|
@@ -84,7 +84,7 @@ Private work (available on request):
 
 For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](https://github.com/Rafix4x?tab=repositories)**.
 
-## 🧰 Tech Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" alt="Toolbox" width="28" height="28" /> Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=go,js,nodejs,express,python,html,css,git,github,vercel,railway,linux,vscode,obsidian,cloudflare,docker&theme=dark&perline=16" alt="Go, Node.js, Express, Python, JavaScript, HTML, CSS, Git, GitHub, Vercel, Railway, Linux, VS Code, Obsidian, Cloudflare, and Docker" />
@@ -98,14 +98,14 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 | **Workflow** | Git, GitHub, VS Code, Obsidian, Bash |
 | **Currently learning** | System design and cloud architecture |
 
-## 📡 Now
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Man Technologist" width="28" height="28" /> Now
 
 - 🔧 Building **API services** that stay small and easy to deploy
 - 🧪 Writing tests and adding CI where they earn their keep
 - 📚 Studying **system design** and **cloud architecture**
 - 💬 Open to collaboration and contract work — see [Work With Me](#-work-with-me)
 
-## 💠 Raficore Principles
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gem%20Stone.png" alt="Gem Stone" width="28" height="28" /> Raficore Principles
 
 <div align="center">
   <img src="assets/philosophy-god.svg" width="100%" alt="Rafix4x philosophy illustration" />
@@ -116,20 +116,20 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 3. Ship useful work before polishing the noise.
 4. Learn continuously and improve the system with every iteration.
 
-## 🤝 Work With Me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="28" height="28" /> Work With Me
 
 - **Open to** — API builds, backend fixes, and automation work
 - **How to reach me** — open an issue or discussion on any public repository
 - **Response time** — usually within a few days
 
 
-## 🌱 Open Source
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Recycling%20Symbol.png" alt="Recycling Symbol" width="28" height="28" /> Open Source
 
 - Issues and feature requests are welcome on any public repository.
 - Small, focused pull requests are reviewed faster than large rewrites.
 - Prefer a discussion first for anything bigger than a bug fix.
 
-## 📈 GitHub Stats
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="26" height="26" /> GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Rafix4x&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub stats" />
@@ -140,7 +140,7 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
   <img src="https://streak-stats.demolab.com?user=Rafix4x&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak" />
 </div>
 
-## 📊 Quick Facts
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" alt="Check Mark Button" width="26" height="26" /> Quick Facts
 
 | | |
 |:--|:--|
@@ -150,7 +150,7 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 | **Portfolio** | [rafix4x.cyou](https://rafix4x.cyou) |
 | **Public repos** | [github.com/Rafix4x?tab=repositories](https://github.com/Rafix4x?tab=repositories) |
 
-## 🔗 Connect
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" alt="Link" width="26" height="26" /> Connect
 
 The best way to reach me is on **[GitHub](https://github.com/Rafix4x)** — open an issue or discussion on a relevant public repository, or check my profile for the latest work.
 
