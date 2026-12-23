@@ -13,7 +13,12 @@
 </p>
 
 <p>
-  <img src="https://ghpvc.vercel.app/api?username=Rafix4x&style=for-the-badge&color=00F5FF" alt="Profile views" />
+  <a href="https://github.com/journey-ad/Moe-Counter">
+    <img src="https://count.getloli.com/@Rafix4x?theme=nixietube-1&padding=6&darkmode=auto" alt="Visitor counter" />
+  </a>
+</p>
+
+<p>
   <img src="https://img.shields.io/github/stars/Rafix4x/godfather?style=for-the-badge&logo=github&label=STARS&color=7F00FF" alt="Stars on godfather" />
   <img src="https://img.shields.io/github/followers/Rafix4x?style=for-the-badge&logo=github&label=FOLLOWERS&color=00C8FF" alt="GitHub followers" />
   <img src="https://img.shields.io/github/last-commit/Rafix4x/Rafix4x?style=for-the-badge&logo=git&color=7F00FF&label=LAST%20UPDATE" alt="Last README update" />
