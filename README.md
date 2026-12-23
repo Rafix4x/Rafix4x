@@ -28,6 +28,8 @@
 - [📡 Now](#-now)
 - [💠 Raficore Principles](#-raficore-principles)
 - [🤝 Work With Me](#-work-with-me)
+- [🌱 Open Source](#-open-source)
+- [📊 Quick Facts](#-quick-facts)
 - [🔗 Connect](#-connect)
 
 ## 👋 About
@@ -92,7 +94,7 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 ## 📡 Now
 
 - 🔧 Building **API services** that stay small and easy to deploy
-- 🧪 Adding tests and CI to my public repositories
+- 🧪 Writing tests and adding CI where they earn their keep
 - 📚 Studying **system design** and **cloud architecture**
 - 💬 Open to collaboration and contract work — see [Work With Me](#-work-with-me)
 
@@ -112,6 +114,23 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 - **Open to** — API builds, backend fixes, and automation work
 - **How to reach me** — open an issue or discussion on any public repository
 - **Response time** — usually within a few days
+
+
+## 🌱 Open Source
+
+- Issues and feature requests are welcome on any public repository.
+- Small, focused pull requests are reviewed faster than large rewrites.
+- Prefer a discussion first for anything bigger than a bug fix.
+
+## 📊 Quick Facts
+
+| | |
+|:--|:--|
+| **Based in** | Bangladesh 🇧🇩 |
+| **Focus** | Backend systems · APIs · Automation |
+| **Primary languages** | Go · Python · JavaScript · Node.js |
+| **Portfolio** | [rafix4x.cyou](https://rafix4x.cyou) |
+| **Public repos** | [github.com/Rafix4x?tab=repositories](https://github.com/Rafix4x?tab=repositories) |
 
 ## 🔗 Connect
 
