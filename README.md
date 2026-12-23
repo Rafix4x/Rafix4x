@@ -13,8 +13,10 @@
 </p>
 
 <p>
+  <img src="https://ghpvc.vercel.app/api?username=Rafix4x&style=for-the-badge&color=00F5FF" alt="Profile views" />
   <img src="https://img.shields.io/github/stars/Rafix4x/godfather?style=for-the-badge&logo=github&label=STARS&color=7F00FF" alt="Stars on godfather" />
-  <img src="https://img.shields.io/github/last-commit/Rafix4x/Rafix4x?style=for-the-badge&logo=git&color=00C8FF&label=LAST%20UPDATE" alt="Last README update" />
+  <img src="https://img.shields.io/github/followers/Rafix4x?style=for-the-badge&logo=github&label=FOLLOWERS&color=00C8FF" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/last-commit/Rafix4x/Rafix4x?style=for-the-badge&logo=git&color=7F00FF&label=LAST%20UPDATE" alt="Last README update" />
 </p>
 
 </div>
@@ -29,6 +31,7 @@
 - [💠 Raficore Principles](#-raficore-principles)
 - [🤝 Work With Me](#-work-with-me)
 - [🌱 Open Source](#-open-source)
+- [📈 GitHub Stats](#-github-stats)
 - [📊 Quick Facts](#-quick-facts)
 - [🔗 Connect](#-connect)
 
@@ -36,6 +39,10 @@
 
 <div align="center">
   <img src="assets/about-god.svg" width="100%" alt="Rafix4x identity illustration" />
+</div>
+
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="rafix4x terminal" />
 </div>
 
 I’m **Rafi**, a Bangladesh-based developer focused on backend systems, REST APIs, and automation. I enjoy turning rough ideas into practical services with clear interfaces, maintainable code, and deployment-friendly workflows.
@@ -121,6 +128,17 @@ For the latest repository list, visit **[github.com/Rafix4x?tab=repositories](ht
 - Issues and feature requests are welcome on any public repository.
 - Small, focused pull requests are reviewed faster than large rewrites.
 - Prefer a discussion first for anything bigger than a bug fix.
+
+## 📈 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rafix4x&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="49%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafix4x&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="49%" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Rafix4x&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak" />
+</div>
 
 ## 📊 Quick Facts
 
