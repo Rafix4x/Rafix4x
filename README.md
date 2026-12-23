@@ -45,6 +45,13 @@
   <img src="assets/terminal.svg" width="100%" alt="rafix4x terminal" />
 </div>
 
+<a href="https://github.com/Sur1ive/contribution-fx">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafix4x/Rafix4x/output/contribution-fx-dark.svg" />
+    <img alt="contribution-fx — animated contribution graph" src="https://raw.githubusercontent.com/Rafix4x/Rafix4x/output/contribution-fx.svg" />
+  </picture>
+</a>
+
 I’m **Rafi**, a Bangladesh-based developer focused on backend systems, REST APIs, and automation. I enjoy turning rough ideas into practical services with clear interfaces, maintainable code, and deployment-friendly workflows.
 
 ```js
