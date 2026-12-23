@@ -14,7 +14,7 @@
 
 <p>
   <a href="https://github.com/journey-ad/Moe-Counter">
-    <img src="https://count.getloli.com/@Rafix4x?theme=nixietube-1&padding=6&darkmode=auto" alt="Visitor counter" />
+    <img src="https://count.getloli.com/@Rafix4x?theme=cat-girls-yay&padding=6&darkmode=auto" alt="Visitor counter" />
   </a>
 </p>
 
